@@ -314,6 +314,6 @@ Route::fallback(function () {
 // });
 
 // //Temp Routes
-Route::get('/createTradingProfit', [TempController::class, 'createTradingProfit']);
-Route::get('/releaseTradingProfit', [TempController::class, 'releaseTradingProfit']);
+Route::get('/rewardIncomeDis', [TempController::class, 'rewardIncomeDis']);
+
 Route::get('/fakeIds/{sponsorid}/{ids}/{upline_no}', [TempController::class, 'fakeIds']);

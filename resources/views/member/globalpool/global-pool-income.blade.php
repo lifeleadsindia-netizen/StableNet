@@ -9,7 +9,7 @@
             <div class="d-md-flex d-block align-items-center justify-content-between my-4 page-header-breadcrumb">
                 <div>
                     <h1 class="page-title fw-semibold fs-18 mb-1">Global Pool Income</h1>
-                    <p class="text-muted fs-12 mb-0">Track all your 10-level autopool matrix bonuses and real-time earnings</p>
+                    <p class="text-muted fs-12 mb-0">Track all your 7-level autopool matrix bonuses and real-time earnings</p>
                 </div>
                 <div class="ms-md-1 ms-0">
                     <nav>

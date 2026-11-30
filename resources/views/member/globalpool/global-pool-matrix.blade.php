@@ -9,7 +9,8 @@
             <div class="d-md-flex d-block align-items-center justify-content-between my-4 page-header-breadcrumb">
                 <div>
                     <h1 class="page-title fw-semibold fs-18 mb-1">Global Pool Matrix</h1>
-                    <p class="text-muted fs-12 mb-0">10-Level autopool 2x matrix distribution and real-time level progress</p>
+                    <p class="text-muted fs-12 mb-0">7-Level autopool 2x matrix distribution and real-time level progress
+                    </p>
                 </div>
                 <div class="ms-md-1 ms-0">
                     <nav>
@@ -35,7 +36,8 @@
                 <div class="card-body p-3">
                     <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
                         <div class="d-flex align-items-center">
-                            <div class="avatar avatar-sm rounded-circle bg-primary-transparent text-primary me-2.5 d-flex align-items-center justify-content-center">
+                            <div
+                                class="avatar avatar-sm rounded-circle bg-primary-transparent text-primary me-2.5 d-flex align-items-center justify-content-center">
                                 <i class="ri-apps-2-line fs-16"></i>
                             </div>
                             <div>
@@ -48,8 +50,8 @@
                         <div class="d-none d-lg-flex flex-wrap gap-1.5">
                             @foreach ($slots as $sId => $slotItem)
                                 <a href="{{ url('/member/globalpool/globalpool-matrix/' . $sId) }}"
-                                   class="btn btn-sm px-2.5 py-1.5 fw-semibold {{ $sId == $activePoolId ? 'btn-primary shadow-sm' : 'btn-outline-light text-dark bg-light border-0' }}"
-                                   style="border-radius: 8px; font-size: 11.5px;">
+                                    class="btn btn-sm px-2.5 py-1.5 fw-semibold {{ $sId == $activePoolId ? 'btn-primary shadow-sm' : 'btn-outline-light text-dark bg-light border-0' }}"
+                                    style="border-radius: 8px; font-size: 11.5px;">
                                     {{ $slotItem['name'] }}
                                 </a>
                             @endforeach
@@ -58,7 +60,8 @@
                         <!-- Dropdown (Mobile Devices) -->
                         <div class="d-lg-none w-100">
                             <label class="form-label fs-11 text-muted fw-semibold mb-1">Switch Pool Slot:</label>
-                            <select class="form-select form-select-sm" onchange="window.location.href='{{ url('/member/globalpool/globalpool-matrix') }}/' + this.value">
+                            <select class="form-select form-select-sm"
+                                onchange="window.location.href='{{ url('/member/globalpool/globalpool-matrix') }}/' + this.value">
                                 @foreach ($slots as $sId => $slotItem)
                                     <option value="{{ $sId }}" {{ $sId == $activePoolId ? 'selected' : '' }}>
                                         {{ $slotItem['name'] }}
@@ -78,7 +81,8 @@
                         style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-radius: 14px;">
                         <div class="card-body p-3">
                             <div class="d-flex align-items-center justify-content-between mb-2">
-                                <span class="fs-12 fw-semibold text-uppercase tracking-wider" style="color: #15803d; letter-spacing: 0.5px;">
+                                <span class="fs-12 fw-semibold text-uppercase tracking-wider"
+                                    style="color: #15803d; letter-spacing: 0.5px;">
                                     Total Matrix Team
                                 </span>
                                 <div class="avatar avatar-sm rounded-circle d-flex align-items-center justify-content-center"
@@ -106,7 +110,8 @@
                         style="background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); border-radius: 14px;">
                         <div class="card-body p-3">
                             <div class="d-flex align-items-center justify-content-between mb-2">
-                                <span class="fs-12 fw-semibold text-uppercase tracking-wider" style="color: #1d4ed8; letter-spacing: 0.5px;">
+                                <span class="fs-12 fw-semibold text-uppercase tracking-wider"
+                                    style="color: #1d4ed8; letter-spacing: 0.5px;">
                                     Earned in {{ $activeSlot['name'] }}
                                 </span>
                                 <div class="avatar avatar-sm rounded-circle d-flex align-items-center justify-content-center"
@@ -134,7 +139,8 @@
                         style="background: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 100%); border-radius: 14px;">
                         <div class="card-body p-3">
                             <div class="d-flex align-items-center justify-content-between mb-2">
-                                <span class="fs-12 fw-semibold text-uppercase tracking-wider" style="color: #7e22ce; letter-spacing: 0.5px;">
+                                <span class="fs-12 fw-semibold text-uppercase tracking-wider"
+                                    style="color: #7e22ce; letter-spacing: 0.5px;">
                                     Rate Per Member
                                 </span>
                                 <div class="avatar avatar-sm rounded-circle d-flex align-items-center justify-content-center"
@@ -162,7 +168,8 @@
                         style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border-radius: 14px;">
                         <div class="card-body p-3">
                             <div class="d-flex align-items-center justify-content-between mb-2">
-                                <span class="fs-12 fw-semibold text-uppercase tracking-wider" style="color: #b45309; letter-spacing: 0.5px;">
+                                <span class="fs-12 fw-semibold text-uppercase tracking-wider"
+                                    style="color: #b45309; letter-spacing: 0.5px;">
                                     Total Potential
                                 </span>
                                 <div class="avatar avatar-sm rounded-circle d-flex align-items-center justify-content-center"
@@ -199,14 +206,15 @@
                                     <i class="ri-user-shared-line me-1 text-primary"></i> 2x Binary Matrix
                                 </span>
                                 <a href="{{ url('/member/globalpool/globalpool-members/' . $activePoolId . '/' . $activeSlot['value']) }}"
-                                   class="btn btn-sm btn-primary-transparent fw-semibold fs-12">
+                                    class="btn btn-sm btn-primary-transparent fw-semibold fs-12">
                                     <i class="ri-team-line me-1"></i> View Tree Members
                                 </a>
                             </div>
                         </div>
                         <div class="card-body p-4">
                             <div class="table-responsive">
-                                <table id="file-export" class="table table-bordered table-hover text-nowrap w-100 align-middle">
+                                <table id="file-export"
+                                    class="table table-bordered table-hover text-nowrap w-100 align-middle">
                                     <thead class="table-light">
                                         <tr>
                                             <th class="text-center" style="width: 70px;">Level</th>
@@ -219,7 +227,7 @@
                                         </tr>
                                     </thead>
                                     <tbody>
-                                        @for ($l = 1; $l <= 10; $l++)
+                                        @for ($l = 1; $l <= 7; $l++)
                                             @php
                                                 $required = pow(2, $l);
                                                 $achieved = $array[$l] ?? 0;
@@ -227,8 +235,10 @@
                                                 $lvlIncome = $amount[$l] ?? 0;
                                             @endphp
                                             <tr>
-                                                <td class="text-center" data-order="{{ sprintf('%02d', $l) }}" data-sort="{{ sprintf('%02d', $l) }}">
-                                                    <span class="badge bg-primary-transparent text-primary px-2.5 py-1 fs-12 fw-bold">
+                                                <td class="text-center" data-order="{{ sprintf('%02d', $l) }}"
+                                                    data-sort="{{ sprintf('%02d', $l) }}">
+                                                    <span
+                                                        class="badge bg-primary-transparent text-primary px-2.5 py-1 fs-12 fw-bold">
                                                         Level {{ $l }}
                                                     </span>
                                                 </td>
@@ -238,41 +248,51 @@
                                                 </td>
                                                 <td data-order="{{ $achieved }}" data-sort="{{ $achieved }}">
                                                     <div class="d-flex align-items-center">
-                                                        <span class="fw-bold fs-13 {{ $achieved > 0 ? 'text-primary' : 'text-muted' }}">
+                                                        <span
+                                                            class="fw-bold fs-13 {{ $achieved > 0 ? 'text-primary' : 'text-muted' }}">
                                                             {{ number_format($achieved) }}
                                                         </span>
-                                                        <span class="text-muted fs-11 ms-1">/ {{ number_format($required) }}</span>
+                                                        <span class="text-muted fs-11 ms-1">/
+                                                            {{ number_format($required) }}</span>
                                                     </div>
                                                 </td>
                                                 <td data-order="{{ $percent }}" data-sort="{{ $percent }}">
                                                     <div class="d-flex align-items-center gap-2">
-                                                        <div class="progress progress-xs flex-grow-1" style="height: 6px; border-radius: 10px; background: #e2e8f0;">
+                                                        <div class="progress progress-xs flex-grow-1"
+                                                            style="height: 6px; border-radius: 10px; background: #e2e8f0;">
                                                             <div class="progress-bar {{ $percent >= 100 ? 'bg-success' : 'bg-primary' }}"
-                                                                 role="progressbar" style="width: {{ $percent }}%"
-                                                                 aria-valuenow="{{ $percent }}" aria-valuemin="0" aria-valuemax="100"></div>
+                                                                role="progressbar" style="width: {{ $percent }}%"
+                                                                aria-valuenow="{{ $percent }}" aria-valuemin="0"
+                                                                aria-valuemax="100"></div>
                                                         </div>
-                                                        <span class="fs-11 fw-semibold {{ $percent >= 100 ? 'text-success' : 'text-secondary' }}" style="min-width: 38px;">
+                                                        <span
+                                                            class="fs-11 fw-semibold {{ $percent >= 100 ? 'text-success' : 'text-secondary' }}"
+                                                            style="min-width: 38px;">
                                                             {{ $percent }}%
                                                         </span>
                                                     </div>
                                                 </td>
                                                 <td data-order="{{ $perMemberIncome }}" data-sort="{{ $perMemberIncome }}">
-                                                    <span class="badge bg-light text-secondary border px-2 py-1 fs-11 fw-medium">
+                                                    <span
+                                                        class="badge bg-light text-secondary border px-2 py-1 fs-11 fw-medium">
                                                         ${{ number_format($perMemberIncome, 2) }} / member
                                                     </span>
                                                 </td>
                                                 <td data-order="{{ $lvlIncome }}" data-sort="{{ $lvlIncome }}">
-                                                    <span class="badge bg-success-transparent text-success px-2.5 py-1.5 fs-12 fw-bold">
+                                                    <span
+                                                        class="badge bg-success-transparent text-success px-2.5 py-1.5 fs-12 fw-bold">
                                                         ${{ number_format($lvlIncome, 2) }}
                                                     </span>
                                                 </td>
-                                                <td class="text-center" data-order="{{ $achieved >= $required ? 2 : ($achieved > 0 ? 1 : 0) }}">
+                                                <td class="text-center"
+                                                    data-order="{{ $achieved >= $required ? 2 : ($achieved > 0 ? 1 : 0) }}">
                                                     @if ($achieved >= $required)
                                                         <span class="badge bg-success text-white px-2.5 py-1 fs-11 fw-semibold">
                                                             <i class="ri-checkbox-circle-line me-1"></i> Completed
                                                         </span>
                                                     @elseif ($achieved > 0)
-                                                        <span class="badge bg-info-transparent text-info px-2.5 py-1 fs-11 fw-semibold">
+                                                        <span
+                                                            class="badge bg-info-transparent text-info px-2.5 py-1 fs-11 fw-semibold">
                                                             <i class="ri-loader-4-line ri-spin me-1"></i> In Progress
                                                         </span>
                                                     @else
@@ -294,8 +314,10 @@
                                                     $overallPercent = min(100, round(($totalMatrixMembers / 2046) * 100, 1));
                                                 @endphp
                                                 <div class="d-flex align-items-center gap-2">
-                                                    <div class="progress progress-xs flex-grow-1" style="height: 6px; border-radius: 10px; background: #cbd5e1;">
-                                                        <div class="progress-bar bg-success" style="width: {{ $overallPercent }}%"></div>
+                                                    <div class="progress progress-xs flex-grow-1"
+                                                        style="height: 6px; border-radius: 10px; background: #cbd5e1;">
+                                                        <div class="progress-bar bg-success"
+                                                            style="width: {{ $overallPercent }}%"></div>
                                                     </div>
                                                     <span class="fs-11 fw-bold text-success">{{ $overallPercent }}%</span>
                                                 </div>
